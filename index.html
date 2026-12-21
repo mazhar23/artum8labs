@@ -161,7 +161,6 @@
             background-clip: text;
             -webkit-background-clip: text;
             color: transparent;
-            animation: gradient 10s linear infinite;
             display: inline-block;
         }
 
@@ -729,8 +728,8 @@
                     <h1 class="text-4xl md:text-6xl font-bold text-white mb-4">Artum8 Labs — Web Apps, 3D & Fintech
                         Studio</h1>
                     <p id="typewriter-text"
-                        class="text-xl md:text-2xl font-light animated-gradient-text min-h-[2.25rem]">
-
+                        class="text-xl md:text-2xl font-light animated-gradient-text min-h-[2.25rem] whitespace-nowrap overflow-hidden">
+                        Transforming Visions into Digital Reality
                     </p>
                     <p class="text-lg text-gray-400 max-w-2xl mx-auto lg:mx-0">
                         We are visionary architects of digital experiences, specializing in advanced web applications,
@@ -2070,36 +2069,7 @@
             mobileMenu.classList.toggle('hidden');
         });
 
-        // Typewriter effect for hero text (rAF-driven, no per-char setTimeout churn)
-        const typewriterText = document.getElementById('typewriter-text');
-        const text = 'Transforming Visions into Digital Reality';
-        let typeIndex = 0;
-        let typeRaf = null;
-
-        function typeTick() {
-            if (typeIndex < text.length) {
-                typeIndex++;
-                typewriterText.textContent = text.slice(0, typeIndex);
-                typeRaf = requestAnimationFrame(typeTick);
-            } else {
-                typeRaf = null;
-            }
-        }
-
-        // Start typewriter effect when the page is idle, and pause while hidden
-        document.addEventListener('visibilitychange', () => {
-            if (document.hidden) {
-                if (typeRaf) cancelAnimationFrame(typeRaf);
-                typeRaf = null;
-            } else if (!typeRaf && typeIndex < text.length) {
-                typeRaf = requestAnimationFrame(typeTick);
-            }
-        });
-        window.addEventListener('load', () => {
-            if (!document.hidden && typeIndex < text.length) {
-                setTimeout(() => { if (!typeRaf) typeRaf = requestAnimationFrame(typeTick); }, 800);
-            }
-        });
+        // Hero text is static (no typewriter) to avoid layout shift from changing content.
 
         // Statistics counters removed — the hero now shows only honest, non-numeric commitments.
 
