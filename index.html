@@ -32,9 +32,7 @@
 
     <!-- JSON-LD moved to end of body for faster First Paint -->
 
-    <link rel="preload" as="style" onload="this.onload=null;this.rel='stylesheet'" href="/css/main.888DE064.css" />
-    <noscript><link rel="stylesheet" href="/css/main.888DE064.css" /></noscript>
-    <link rel="preload" as="image" href="/images/hero-poster.jpg" fetchpriority="high" />
+    <link rel="stylesheet" href="/css/main.888DE064.css" />
 
     <style>
         /* Magical Bento Box Effects */
@@ -491,13 +489,27 @@
             href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap">
         <link rel="stylesheet"
             href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap">
-    </noscript><!-- GA4 (Google Analytics 4) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FS9T95JPNH"></script>
+    </noscript><!-- GA4 (Google Analytics 4) — deferred for 0ms TBT -->
     <script>
         window.dataLayer = window.dataLayer || [];
         function gtag() { dataLayer.push(arguments); }
         gtag('js', new Date());
         gtag('config', 'G-FS9T95JPNH');
+        (function () {
+            var loaded = false;
+            function loadGA() {
+                if (loaded) return;
+                loaded = true;
+                var s = document.createElement('script');
+                s.async = true;
+                s.src = 'https://www.googletagmanager.com/gtag/js?id=G-FS9T95JPNH';
+                document.head.appendChild(s);
+            }
+            window.addEventListener('load', function () { setTimeout(loadGA, 2500); }, { once: true });
+            ['pointerdown', 'keydown', 'scroll'].forEach(function (ev) {
+                window.addEventListener(ev, loadGA, { once: true, passive: true });
+            });
+        })();
     </script>
 </head>
 
@@ -1122,9 +1134,9 @@
                             <div class="text-center">
                                 <div
                                     class="w-32 h-32 bg-gradient-to-br from-orange-400 to-orange-600 rounded-full flex items-center justify-center mb-6 mx-auto overflow-hidden">
-                                    <img src="/images/ai-powered-automation.png" alt="AI-Powered Automation Logo"
+                                    <img src="/images/ai-powered-automation.webp" alt="AI-Powered Automation Logo"
                                         class="w-20 h-20 object-contain" width="80" height="80"
-                                        style="aspect-ratio: 135 / 144;"  decoding="async"/>
+                                        style="aspect-ratio: 135 / 144;" loading="lazy" decoding="async"/>
                                 </div>
                                 <h3 class="text-2xl font-bold text-gray-800 mb-4">AI-Powered Automation</h3>
                                 <p class="text-gray-600">Reduce operational overhead with intelligent automation</p>
@@ -1157,8 +1169,8 @@
                     <div class="relative z-10">
                         <div
                             class="w-16 h-16 bg-gradient-to-br from-accent to-accent-600 rounded-xl flex items-center justify-center mb-6 group-hover:rotate-12 transition-transform duration-500 overflow-hidden">
-                            <img src="/images/web-applications.png" alt="Web Applications Logo"
-                                class="w-12 h-12 object-contain" width="48" height="48"  decoding="async"/>
+                            <img src="/images/web-applications.webp" alt="Web Applications Logo"
+                                class="w-12 h-12 object-contain" width="48" height="48" loading="lazy" decoding="async"/>
                         </div>
                         <h3 class="text-2xl font-bold text-white mb-4">Web Applications</h3>
                         <p class="text-gray-300 mb-6">Enterprise-grade web applications with modern frameworks and
@@ -1195,8 +1207,8 @@
                     <div class="relative z-10">
                         <div
                             class="w-16 h-16 bg-gradient-to-br from-purple-400 to-purple-600 rounded-xl flex items-center justify-center mb-6 group-hover:rotate-12 transition-transform duration-500 overflow-hidden">
-                            <img src="/images/3d-websites.png" alt="3D Websites Logo" class="w-12 h-12 object-contain"
-                                width="48" height="48" style="aspect-ratio: 101 / 96;"  decoding="async"/>
+                            <img src="/images/3d-websites.webp" alt="3D Websites Logo" class="w-12 h-12 object-contain"
+                                width="48" height="48" style="aspect-ratio: 101 / 96;" loading="lazy" decoding="async"/>
                         </div>
                         <h3 class="text-2xl font-bold text-white mb-4">3D Websites</h3>
                         <p class="text-gray-300 mb-6">Immersive 3D experiences that captivate users and create memorable
@@ -1271,8 +1283,8 @@
                     <div class="relative z-10">
                         <div
                             class="w-16 h-16 bg-gradient-to-br from-purple-400 to-purple-600 rounded-xl flex items-center justify-center mb-6 group-hover:rotate-12 transition-transform duration-500 overflow-hidden">
-                            <img src="/images/healthtech.png" alt="Healthtech Logo" class="w-12 h-12 object-contain"
-                                width="48" height="48" style="aspect-ratio: 86 / 80;"  decoding="async"/>
+                            <img src="/images/healthtech.webp" alt="Healthtech Logo" class="w-12 h-12 object-contain"
+                                width="48" height="48" style="aspect-ratio: 86 / 80;" loading="lazy" decoding="async"/>
                         </div>
                         <h3 class="text-2xl font-bold text-white mb-4">Healthtech Platforms</h3>
                         <p class="text-gray-300 mb-6">HIPAA-aware healthcare solutions with advanced accessibility and
@@ -1384,7 +1396,7 @@
                 <div
                     class="group relative bg-gradient-to-br from-primary/50 to-secondary/50 backdrop-blur-sm border border-accent/20 rounded-2xl overflow-hidden transform transition-all duration-500 hover:scale-105 hover:shadow-dramatic">
                     <div class="aspect-video overflow-hidden">
-                        <img src="/images/3d-websites.png"
+                        <img src="/images/3d-websites.webp"
                             alt="3D WebGL Brand Experience Demo"
                             class="w-full h-full object-cover group-hover:scale-110 transition-transform duration-700"
                             loading="lazy" width="400" height="225"  decoding="async"/>
