@@ -449,7 +449,7 @@ body.mono-terminal{
       + '.' + KEY + ' .amc{position:absolute;inset:0;width:100%;height:100%;display:block}');
     var c = cv.getContext('2d');
     if (!c) return;
-    var W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 2);
+    var W = 0, H = 0, dpr = Math.min(window.devicePixelRatio || 1, 1.5);
     function size(){
       var r = host.getBoundingClientRect();
       W = Math.max(40, r.width); H = Math.max(40, r.height);
