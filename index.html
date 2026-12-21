@@ -722,7 +722,12 @@
             </div>
         </div>
 
-        <!-- Canvas Particle Network (lightweight JS, no video) -->
+        <!-- Video Background (mobile + desktop, non-blocking poster) -->
+        <video class="hero-video absolute inset-0 w-full h-full object-cover object-center opacity-35 pointer-events-none" autoplay muted loop playsinline
+            preload="metadata" poster="/images/hero-poster.webp" disablePictureInPicture
+            controlsList="nodownload nofullscreen noremoteplayback">
+            <source src="/videos/banner.mp4" type="video/mp4" />
+        </video>
         <canvas id="hero-canvas" class="absolute inset-0 w-full h-full -z-10 pointer-events-none"></canvas>
 
         <!-- Video Overlay (keeps text readable) - static gradient, no backdrop blur to avoid costly paint -->
@@ -733,14 +738,13 @@
         <div class="absolute bottom-20 right-10 w-16 h-16 border border-purple-400/30 rotate-12"></div>
         <div class="absolute top-1/2 left-20 w-12 h-12 bg-gradient-to-r from-accent/20 to-purple-400/20 rotate-45"></div>
 
-        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-            <main id="main-content" class="grid lg:grid-cols-2 gap-12 items-center">
+        <div class="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center lg:text-left pt-24 pb-12 lg:pt-0 lg:pb-0">
+            <main id="main-content" class="grid lg:grid-cols-2 gap-8 lg:gap-12 items-center">
                 <!-- Hero Content -->
-                <div class="space-y-8" style="margin-top: 3in;">
-                    <h1 class="text-4xl md:text-6xl font-bold text-white mb-4">Artum8 Labs — Web Apps, 3D & Fintech
-                        Studio</h1>
+                <div class="space-y-6 lg:space-y-8 mt-4 lg:mt-[3in]">
+                    <h1 class="text-3xl sm:text-4xl md:text-6xl font-bold text-white mb-4 leading-tight">Artum8 Labs — Web Apps, 3D &amp; Fintech Studio</h1>
                     <p id="typewriter-text"
-                        class="text-xl md:text-2xl font-light animated-gradient-text min-h-[2.25rem] whitespace-nowrap overflow-hidden">
+                        class="text-lg sm:text-xl md:text-2xl font-light animated-gradient-text min-h-[2.25rem]">
                         Transforming Visions into Digital Reality
                     </p>
                     <p class="text-lg text-gray-400 max-w-2xl mx-auto lg:mx-0">
