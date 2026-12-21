@@ -1,5 +1,7 @@
 User-agent: *
 Allow: /
 Disallow: /404.html
+Disallow: /previews/
+Disallow: /scripts/
 
 Sitemap: https://www.artum8labs.com/sitemap.xml
