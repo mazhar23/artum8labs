@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0a0f" />
+    <title>Three.js & WebGL Without Hurting CWV | Artum8 Labs</title>
+    <meta name="description" content="How to ship 60fps Three.js websites and 3D product configurators while keeping LCP under 2.5s, CLS near zero, and mobile smooth." />
+    <link rel="canonical" href="https://www.artum8labs.com/blog/threejs-webgl-core-web-vitals" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Three.js & WebGL Without Hurting CWV | Artum8 Labs" />
+    <meta property="og:description" content="How to ship 60fps Three.js websites and 3D product configurators while keeping LCP under 2.5s, CLS near zero, and mobile smooth." />
+    <meta property="og:url" content="https://www.artum8labs.com/blog/threejs-webgl-core-web-vitals" />
+    <meta property="og:image" content="https://www.artum8labs.com/images/og-cover.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Three.js & WebGL Without Hurting CWV | Artum8 Labs" />
+    <meta name="twitter:description" content="How to ship 60fps Three.js websites and 3D product configurators while keeping LCP under 2.5s, CLS near zero, and mobile smooth." />
+    <meta name="twitter:image" content="https://www.artum8labs.com/images/og-cover.png" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="/css/gradient-text.css" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FS9T95JPNH"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-FS9T95JPNH');
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.artum8labs.com/blog/threejs-webgl-core-web-vitals#webpage",
+      "url": "https://www.artum8labs.com/blog/threejs-webgl-core-web-vitals",
+      "name": "Three.js & WebGL Without Hurting CWV | Artum8 Labs",
+      "description": "How to ship 60fps Three.js websites and 3D product configurators while keeping LCP under 2.5s, CLS near zero, and mobile smooth.",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Artum8 Labs",
+        "url": "https://www.artum8labs.com/"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.artum8labs.com/blog/threejs-webgl-core-web-vitals#article",
+      "headline": "Shipping Three.js & WebGL Without Hurting Core Web Vitals",
+      "description": "How to ship 60fps Three.js websites and 3D product configurators while keeping LCP under 2.5s, CLS near zero, and mobile smooth.",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "author": {
+        "@type": "Person",
+        "name": "Mazhar Khan",
+        "jobTitle": "Lead Full-Stack Architect & Founder",
+        "url": "https://www.artum8labs.com/team"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Artum8 Labs",
+        "url": "https://www.artum8labs.com/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.artum8labs.com/images/logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.artum8labs.com/blog/threejs-webgl-core-web-vitals#webpage"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.artum8labs.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Engineering Guides",
+          "item": "https://www.artum8labs.com/blog"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Shipping Three.js & WebGL Without Hurting Core Web Vitals",
+          "item": "https://www.artum8labs.com/blog/threejs-webgl-core-web-vitals"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Can a Three.js website score 90+ on Lighthouse?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes—when HTML/CSS renders immediately, 3D assets are Draco/KTX2 compressed, and WebGL initializes non-blockingly."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Should we use Three.js or Spline?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Use Spline for quick decorative accents; use Three.js for custom 3D configurators, strict CWV budgets, and complex state."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Do 3D configurators work inside Shopify?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. We embed lightweight Three.js configurators directly into Shopify product pages synced with variant pricing and cart APIs."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+</head>
+<body class="bg-primary text-white overflow-x-hidden">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-accent focus:text-primary focus:rounded-lg focus:font-semibold">Skip to main content</a>
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-primary/90 backdrop-blur-md border-b border-secondary/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <a href="/" class="flex items-center">
+                            <img src="/images/logo.png" alt="Artum8 Labs Logo" class="h-12 w-auto" width="192" height="48" />
+                        </a>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="/" class="text-gray-300 hover:text-accent transition-colors duration-300 px-3 py-2 rounded-md text-sm">Home</a>
+                        <a href="/services" class="text-gray-300 hover:text-accent transition-colors duration-300 px-3 py-2 rounded-md text-sm">Services</a>
+                        <a href="/portfolio" class="text-gray-300 hover:text-accent transition-colors duration-300 px-3 py-2 rounded-md text-sm">Portfolio</a>
+                        <a href="/blog" class="text-accent font-semibold transition-colors duration-300 px-3 py-2 rounded-md text-sm">Guides</a>
+                        <a href="/how-we-work" class="text-gray-300 hover:text-accent transition-colors duration-300 px-3 py-2 rounded-md text-sm">How We Work</a>
+                        <a href="/automations" class="text-gray-300 hover:text-accent transition-colors duration-300 px-3 py-2 rounded-md text-sm">A8 Automations</a>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <a href="/contact" class="btn-primary">Start Your Transformation</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-300 hover:text-accent p-2" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden bg-primary/95 backdrop-blur-md">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="/" class="text-gray-300 hover:text-accent block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="/services" class="text-gray-300 hover:text-accent block px-3 py-2 rounded-md text-base font-medium">Services</a>
+                <a href="/portfolio" class="text-gray-300 hover:text-accent block px-3 py-2 rounded-md text-base font-medium">Portfolio</a>
+                <a href="/blog" class="text-accent block px-3 py-2 rounded-md text-base font-medium">Guides</a>
+                <a href="/how-we-work" class="text-gray-300 hover:text-accent block px-3 py-2 rounded-md text-base font-medium">How We Work</a>
+                <a href="/automations" class="text-gray-300 hover:text-accent block px-3 py-2 rounded-md text-base font-medium">A8 Automations</a>
+                <a href="/contact" class="btn-primary block mx-3 mt-4 text-center">Start Your Transformation</a>
+            </div>
+        </div>
+    </nav>
+    <main id="main-content" class="pt-24">
+        <article class="py-12 md:py-20">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <nav aria-label="Breadcrumb" class="mb-6 text-xs text-gray-500">
+                    <ol class="flex flex-wrap items-center gap-2">
+                        <li><a href="/" class="hover:text-accent">Home</a></li>
+                        <li aria-hidden="true">/</li>
+                        <li><a href="/blog" class="hover:text-accent">Engineering Guides</a></li>
+                        <li aria-hidden="true">/</li>
+                        <li class="text-gray-400">3D WebGL & Performance</li>
+                    </ol>
+                </nav>
+                <p class="text-xs uppercase tracking-widest text-accent font-semibold mb-3">3D WebGL & Performance · 6 min read</p>
+                <h1 class="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">Shipping Three.js & WebGL Without Hurting Core Web Vitals</h1>
+                <div class="flex flex-wrap items-center gap-4 text-sm text-gray-400 mb-8 pb-6 border-b border-white/10">
+                    <span>By <a href="/team" class="text-white font-semibold hover:text-accent">Mazhar Khan</a>, Lead Full-Stack Architect &amp; Founder</span>
+                    <span>·</span>
+                    <time datetime="2026-12-21">Updated Dec 21, 2026</time>
+                </div>
+                <div class="p-6 md:p-8 rounded-2xl bg-accent/10 border border-accent/30 mb-8">
+                    <p class="text-xs uppercase tracking-widest text-accent font-semibold mb-2">Executive Summary</p>
+                    <p class="text-gray-200 leading-relaxed">3D websites fail Core Web Vitals when heavy GLB models and WebGL shaders block the initial render. You keep LCP under 2.5s and CLS near 0 by rendering semantic HTML first, preloading a lightweight poster image, compressing geometry with Draco/KTX2, and initializing Three.js asynchronously.</p>
+                </div>
+                
+        <section class="py-10 border-b border-white/10">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 animated-gradient-text">1. Decouple First Paint from WebGL Initialization</h2>
+            <div class="space-y-4 text-gray-300 leading-relaxed mb-6">
+                <p>Google measures LCP on the first visible hero element—not when your 3D scene finishes compiling shaders. If the screen stays blank behind a loading spinner, LCP and bounce rate both spike.</p><p>Render the hero headline, CTA, and a preloaded WebP poster immediately, then mount the Three.js canvas on `requestIdleCallback` or IntersectionObserver.</p>
+            </div>
+            <ul class="space-y-2 text-sm text-gray-300 list-disc list-inside bg-secondary/30 p-6 rounded-2xl border border-white/10">
+                <li>Preload hero poster image with `fetchpriority="high"`</li><li>Reserve exact canvas container height to guarantee `CLS < 0.05`</li><li>Never hide body content behind a blocking full-screen preloader</li>
+            </ul>
+        </section>
+        <section class="py-10 border-b border-white/10">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 animated-gradient-text">2. Asset Budgets: Draco, KTX2 & Adaptive DPR</h2>
+            <div class="space-y-4 text-gray-300 leading-relaxed mb-6">
+                <p>Uncompressed Blender exports routinely hit 15–40 MB, crushing mobile bandwidth and GPU memory. Target under 2 MB total for hero 3D assets.</p><p>Cap `devicePixelRatio` at `Math.min(window.devicePixelRatio, 2)` and pause `requestAnimationFrame` loops whenever the canvas scrolls offscreen.</p>
+            </div>
+            <ul class="space-y-2 text-sm text-gray-300 list-disc list-inside bg-secondary/30 p-6 rounded-2xl border border-white/10">
+                <li>Draco mesh compression (often 70–90% geometry size reduction)</li><li>KTX2 / Basis Universal GPU-compressed textures</li><li>Offscreen pause + simplified shader fallback on low-power mobile devices</li>
+            </ul>
+        </section>
+        <section class="py-10 border-b border-white/10">
+            <h2 class="text-2xl md:text-3xl font-bold text-white mb-4 animated-gradient-text">3. SEO & AI Crawlability for 3D Sites</h2>
+            <div class="space-y-4 text-gray-300 leading-relaxed mb-6">
+                <p>Search engines and AI crawlers cannot read text baked into 3D meshes. Keep all product specs, pricing, and FAQs in semantic HTML and JSON-LD underneath the canvas.</p>
+            </div>
+            <ul class="space-y-2 text-sm text-gray-300 list-disc list-inside bg-secondary/30 p-6 rounded-2xl border border-white/10">
+                <li>Full semantic headings, alt text, and structured data in static HTML</li><li>Accessible keyboard controls and `prefers-reduced-motion` support</li><li>Custom 3D/WebGL builds start from $4,500 (3–8 weeks)</li>
+            </ul>
+        </section>
+                <section class="py-12">
+                    <h2 class="text-2xl md:text-3xl font-bold text-white mb-6 animated-gradient-text">Frequently asked questions</h2>
+                    <div class="space-y-4"><div class="p-6 rounded-2xl bg-secondary/40 border border-white/10"><h3 class="text-lg font-semibold text-white mb-2">Can a Three.js website score 90+ on Lighthouse?</h3><p class="text-gray-300 text-sm leading-relaxed">Yes—when HTML/CSS renders immediately, 3D assets are Draco/KTX2 compressed, and WebGL initializes non-blockingly.</p></div><div class="p-6 rounded-2xl bg-secondary/40 border border-white/10"><h3 class="text-lg font-semibold text-white mb-2">Should we use Three.js or Spline?</h3><p class="text-gray-300 text-sm leading-relaxed">Use Spline for quick decorative accents; use Three.js for custom 3D configurators, strict CWV budgets, and complex state.</p></div><div class="p-6 rounded-2xl bg-secondary/40 border border-white/10"><h3 class="text-lg font-semibold text-white mb-2">Do 3D configurators work inside Shopify?</h3><p class="text-gray-300 text-sm leading-relaxed">Yes. We embed lightweight Three.js configurators directly into Shopify product pages synced with variant pricing and cart APIs.</p></div></div>
+                </section>
+                <section class="py-12 border-t border-white/10 text-center">
+                    <h2 class="text-2xl md:text-3xl font-bold text-white mb-4">Planning a build in this space?</h2>
+                    <p class="text-gray-300 mb-6 max-w-2xl mx-auto">Start with a free instant site diagnostic or book a 30-minute architecture call for a fixed-scope proposal.</p>
+                    <div class="flex flex-col sm:flex-row gap-4 justify-center mb-8">
+                        <a href="/contact" class="btn-primary px-8 py-3">Request Architecture Proposal</a>
+                        <a href="https://audit.artum8labs.com/" target="_blank" rel="noopener noreferrer" class="btn-secondary px-8 py-3">Run Free Website Audit</a>
+                    </div>
+                    <div class="flex flex-wrap gap-3 justify-center"><a href="/services/3d-websites-webgl-experiences" class="px-4 py-2 rounded-full bg-secondary/60 border border-white/10 text-sm text-gray-300 hover:text-accent hover:border-accent transition-colors">3D & WebGL Experiences</a><a href="/threejs-vs-spline-for-3d-websites" class="px-4 py-2 rounded-full bg-secondary/60 border border-white/10 text-sm text-gray-300 hover:text-accent hover:border-accent transition-colors">Three.js vs Spline</a><a href="/services/seo" class="px-4 py-2 rounded-full bg-secondary/60 border border-white/10 text-sm text-gray-300 hover:text-accent hover:border-accent transition-colors">Technical SEO</a></div>
+                </section>
+            </div>
+        </article>
+    </main>
+    <footer class="bg-primary/95 border-t border-secondary/30 text-gray-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <img src="/images/logo.png" alt="Artum8 Labs Logo" class="h-10 w-auto mb-4" width="160" height="40" />
+                    <p class="text-sm text-gray-400">Engineering high-performance web systems, WebGL experiences, and enterprise digital solutions.</p>
+                    <p class="text-xs text-gray-500 mt-2"><a href="mailto:hello@artum8labs.com" class="hover:text-accent">hello@artum8labs.com</a></p>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Services</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="/services/web-applications-cloud-architecture" class="hover:text-accent">Web Applications</a></li>
+                        <li><a href="/services/3d-websites-webgl-experiences" class="hover:text-accent">3D & WebGL</a></li>
+                        <li><a href="/services/fintech-solutions-payment-infrastructure" class="hover:text-accent">Fintech Solutions</a></li>
+                        <li><a href="/services/healthtech-platforms-clinical-portals" class="hover:text-accent">Healthtech Platforms</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Company</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="/about" class="hover:text-accent">About Us</a></li>
+                        <li><a href="/blog" class="hover:text-accent">Engineering Guides</a></li>
+                        <li><a href="/how-we-work" class="hover:text-accent">How We Work</a></li>
+                        <li><a href="/portfolio" class="hover:text-accent">Portfolio</a></li>
+                        <li><a href="/team" class="hover:text-accent">Team</a></li>
+                        <li><a href="/automations" class="hover:text-accent">A8 Automations</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Legal &amp; Profiles</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="/privacy" class="hover:text-accent">Privacy Policy</a></li>
+                        <li><a href="/terms" class="hover:text-accent">Terms of Service</a></li>
+                        <li><a href="/contact" class="hover:text-accent">Contact</a></li>
+                        <li><a href="https://www.goodfirms.co/company/artum-8-labs" target="_blank" rel="noopener noreferrer" class="hover:text-accent">GoodFirms Profile</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-secondary/20 pt-8 text-center text-xs text-gray-500">
+                <p>&copy; 2026 Artum8 Labs. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (mobileMenuButton && mobileMenu) {
+            mobileMenuButton.addEventListener('click', () => {
+                const expanded = mobileMenuButton.getAttribute('aria-expanded') === 'true' || false;
+                mobileMenuButton.setAttribute('aria-expanded', !expanded);
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+    </script>
+</body>
+</html>

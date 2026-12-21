@@ -244,4 +244,34 @@
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
+  <url>
+    <loc>https://www.artum8labs.com/blog</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.85</priority>
+    <changefreq>weekly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.artum8labs.com/blog/hipaa-compliant-patient-portal-architecture</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.artum8labs.com/blog/fintech-payment-ledger-architecture</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.artum8labs.com/blog/ai-automation-roi-rag-workflows</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.artum8labs.com/blog/threejs-webgl-core-web-vitals</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
 </urlset>
