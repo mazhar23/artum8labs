@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#0a0a0f" />
+    <title>Custom Fintech Platform vs BaaS | Artum8 Labs</title>
+    <meta name="description" content="Compare building a custom fintech ledger and payment stack vs using Banking-as-a-Service (BaaS). Costs, compliance, and lock-in compared." />
+    <link rel="canonical" href="https://www.artum8labs.com/custom-fintech-platform-vs-baas" />
+    <meta property="og:type" content="article" />
+    <meta property="og:title" content="Custom Fintech Platform vs BaaS | Artum8 Labs" />
+    <meta property="og:description" content="Compare building a custom fintech ledger and payment stack vs using Banking-as-a-Service (BaaS). Costs, compliance, and lock-in compared." />
+    <meta property="og:url" content="https://www.artum8labs.com/custom-fintech-platform-vs-baas" />
+    <meta property="og:image" content="https://www.artum8labs.com/images/og-cover.png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Custom Fintech Platform vs BaaS | Artum8 Labs" />
+    <meta name="twitter:description" content="Compare building a custom fintech ledger and payment stack vs using Banking-as-a-Service (BaaS). Costs, compliance, and lock-in compared." />
+    <meta name="twitter:image" content="https://www.artum8labs.com/images/og-cover.png" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/favicon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/css/main.css" />
+    <link rel="stylesheet" href="/css/gradient-text.css" />
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-FS9T95JPNH"></script>
+    <script>
+        window.dataLayer = window.dataLayer || [];
+        function gtag(){dataLayer.push(arguments);}
+        gtag('js', new Date());
+        gtag('config', 'G-FS9T95JPNH');
+    </script>
+    <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebPage",
+      "@id": "https://www.artum8labs.com/custom-fintech-platform-vs-baas#webpage",
+      "url": "https://www.artum8labs.com/custom-fintech-platform-vs-baas",
+      "name": "Custom Fintech Platform vs BaaS | Artum8 Labs",
+      "description": "Compare building a custom fintech ledger and payment stack vs using Banking-as-a-Service (BaaS). Costs, compliance, and lock-in compared.",
+      "isPartOf": {
+        "@type": "WebSite",
+        "name": "Artum8 Labs",
+        "url": "https://www.artum8labs.com/"
+      }
+    },
+    {
+      "@type": "Article",
+      "@id": "https://www.artum8labs.com/custom-fintech-platform-vs-baas#article",
+      "headline": "Custom Fintech Platform vs BaaS",
+      "description": "Compare building a custom fintech ledger and payment stack vs using Banking-as-a-Service (BaaS). Costs, compliance, and lock-in compared.",
+      "datePublished": "2026-12-21",
+      "dateModified": "2026-12-21",
+      "author": {
+        "@type": "Organization",
+        "name": "Artum8 Labs",
+        "url": "https://www.artum8labs.com/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Artum8 Labs",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.artum8labs.com/images/logo.png"
+        }
+      },
+      "mainEntityOfPage": {
+        "@id": "https://www.artum8labs.com/custom-fintech-platform-vs-baas#webpage"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://www.artum8labs.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Services",
+          "item": "https://www.artum8labs.com/services"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Custom Fintech Platform vs BaaS",
+          "item": "https://www.artum8labs.com/custom-fintech-platform-vs-baas"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Do we need a custom ledger if we use Stripe or a BaaS?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, for any platform holding user balances, escrow, or multi-party splits. An internal double-entry ledger prevents reconciliation drift and makes bank migrations possible."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do you handle PCI-DSS and security?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "We tokenize card data at the PSP edge, enforce strict RBAC, encrypt PII at rest and in transit, and log every financial state transition immutably."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What does a fintech MVP build cost?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Custom fintech platforms typically start from $12,000 depending on payment rails, KYC integrations, and reporting scope."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can you integrate with existing sponsor banks or PSPs?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes—we integrate Stripe, Adyen, Razorpay, Plaid, Wise, and custom bank APIs."
+          }
+        }
+      ]
+    }
+  ]
+}
+    </script>
+</head>
+<body class="bg-primary text-white overflow-x-hidden">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-4 focus:left-4 focus:z-[100] focus:px-4 focus:py-2 focus:bg-accent focus:text-primary focus:rounded-lg focus:font-semibold">Skip to main content</a>
+    <nav class="fixed top-0 left-0 right-0 z-50 bg-primary/90 backdrop-blur-md border-b border-secondary/20">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0">
+                        <a href="/" class="flex items-center">
+                            <img src="/images/logo.png" alt="Artum8 Labs Logo" class="h-12 w-auto" width="192" height="48" />
+                        </a>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <div class="ml-10 flex items-baseline space-x-8">
+                        <a href="/" class="text-gray-300 hover:text-accent transition-colors duration-300 px-3 py-2 rounded-md text-sm">Home</a>
+                        <a href="/services" class="text-gray-300 hover:text-accent transition-colors duration-300 px-3 py-2 rounded-md text-sm">Services</a>
+                        <a href="/portfolio" class="text-gray-300 hover:text-accent transition-colors duration-300 px-3 py-2 rounded-md text-sm">Portfolio</a>
+                        <a href="/how-we-work" class="text-gray-300 hover:text-accent transition-colors duration-300 px-3 py-2 rounded-md text-sm">How We Work</a>
+                        <a href="/team" class="text-gray-300 hover:text-accent transition-colors duration-300 px-3 py-2 rounded-md text-sm">Team</a>
+                        <a href="/success-stories" class="text-gray-300 hover:text-accent transition-colors duration-300 px-3 py-2 rounded-md text-sm">Proof</a>
+                        <a href="/automations" class="text-gray-300 hover:text-accent transition-colors duration-300 px-3 py-2 rounded-md text-sm">A8 Automations</a>
+                    </div>
+                </div>
+                <div class="hidden md:block">
+                    <a href="/contact" class="btn-primary">Start Your Transformation</a>
+                </div>
+                <div class="md:hidden">
+                    <button id="mobile-menu-button" class="text-gray-300 hover:text-accent p-2" aria-label="Toggle mobile menu" aria-expanded="false" aria-controls="mobile-menu">
+                        <svg class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/>
+                        </svg>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="md:hidden hidden bg-primary/95 backdrop-blur-md">
+            <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3">
+                <a href="/" class="text-gray-300 hover:text-accent block px-3 py-2 rounded-md text-base font-medium">Home</a>
+                <a href="/services" class="text-gray-300 hover:text-accent block px-3 py-2 rounded-md text-base font-medium">Services</a>
+                <a href="/portfolio" class="text-gray-300 hover:text-accent block px-3 py-2 rounded-md text-base font-medium">Portfolio</a>
+                <a href="/how-we-work" class="text-gray-300 hover:text-accent block px-3 py-2 rounded-md text-base font-medium">How We Work</a>
+                <a href="/team" class="text-gray-300 hover:text-accent block px-3 py-2 rounded-md text-base font-medium">Team</a>
+                <a href="/success-stories" class="text-gray-300 hover:text-accent block px-3 py-2 rounded-md text-base font-medium">Proof</a>
+                <a href="/automations" class="text-gray-300 hover:text-accent block px-3 py-2 rounded-md text-base font-medium">A8 Automations</a>
+                <a href="/contact" class="btn-primary block mx-3 mt-4 text-center">Start Your Transformation</a>
+            </div>
+        </div>
+    </nav>
+
+    <main id="main-content" class="pt-24">
+        <section class="py-16 md:py-24 bg-gradient-to-b from-primary via-secondary/30 to-primary">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <nav aria-label="Breadcrumb" class="mb-6 text-xs text-gray-500">
+                    <ol class="flex flex-wrap items-center gap-2">
+                        <li><a href="/" class="hover:text-accent">Home</a></li>
+                        <li aria-hidden="true">/</li>
+                        <li><a href="/services" class="hover:text-accent">Services</a></li>
+                        <li aria-hidden="true">/</li>
+                        <li class="text-gray-400">Comparisons</li>
+                    </ol>
+                </nav>
+                <p class="text-xs uppercase tracking-widest text-accent font-semibold mb-4">Decision Guide</p>
+                <h1 class="text-4xl md:text-6xl font-bold text-white mb-6 leading-tight">Custom Fintech Platform vs BaaS</h1>
+                <p class="text-lg md:text-xl text-gray-300 leading-relaxed mb-8">Fintech teams face a foundational architecture decision early on: launch quickly on a Banking-as-a-Service (BaaS) provider or build custom ledger, orchestration, and compliance layers. Choosing wrong creates expensive migrations right as volume scales.</p>
+                <div class="p-6 md:p-8 rounded-2xl bg-accent/10 border border-accent/30">
+                    <p class="text-xs uppercase tracking-widest text-accent font-semibold mb-2">Short answer</p>
+                    <p class="text-gray-200 leading-relaxed">Use BaaS for regulated banking rails (virtual accounts, card issuing, ACH/SEPA) while keeping your core double-entry ledger, risk rules, and user experience in your own codebase so you are never locked into a single sponsor bank.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 bg-primary">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-2xl md:text-4xl font-bold text-white mb-8 animated-gradient-text">Side-by-side comparison</h2>
+                <div class="overflow-x-auto rounded-2xl border border-white/10">
+                    <table class="w-full text-sm">
+                        <thead class="bg-secondary/60">
+                            <tr>
+                                <th scope="col" class="text-left py-4 pr-4 pl-6 text-gray-400 font-semibold uppercase text-xs tracking-wider">Dimension</th>
+                                <th scope="col" class="text-left py-4 pr-4 text-white font-semibold">BaaS-First Stack</th>
+                                <th scope="col" class="text-left py-4 pr-6 text-white font-semibold">Custom Ledger + Multi-Rail</th>
+                            </tr>
+                        </thead>
+                        <tbody class="bg-secondary/20">
+                            <tr class="border-b border-white/10"><th scope="row" class="text-left py-4 pr-4 pl-6 text-white font-semibold align-top">Time to MVP</th><td class="py-4 pr-4 text-gray-300 align-top">4–8 weeks using turnkey BaaS SDKs</td><td class="py-4 pr-6 text-gray-300 align-top">8–14 weeks with custom double-entry ledger</td></tr><tr class="border-b border-white/10"><th scope="row" class="text-left py-4 pr-4 pl-6 text-white font-semibold align-top">Vendor lock-in</th><td class="py-4 pr-4 text-gray-300 align-top">High; ledger and KYC state live inside one provider</td><td class="py-4 pr-6 text-gray-300 align-top">Low; swap payment or bank partners behind your API</td></tr><tr class="border-b border-white/10"><th scope="row" class="text-left py-4 pr-4 pl-6 text-white font-semibold align-top">Unit economics</th><td class="py-4 pr-4 text-gray-300 align-top">Higher per-transaction & active-account fees</td><td class="py-4 pr-6 text-gray-300 align-top">Lower marginal cost at scale via direct PSPs</td></tr><tr class="border-b border-white/10"><th scope="row" class="text-left py-4 pr-4 pl-6 text-white font-semibold align-top">Compliance control</th><td class="py-4 pr-4 text-gray-300 align-top">Shared with BaaS sponsor bank; less flexibility</td><td class="py-4 pr-6 text-gray-300 align-top">Full audit trail, custom KYC/AML rules, PCI alignment</td></tr><tr class="border-b border-white/10"><th scope="row" class="text-left py-4 pr-4 pl-6 text-white font-semibold align-top">Data & reconciliation</th><td class="py-4 pr-4 text-gray-300 align-top">Constrained to provider webhooks and reports</td><td class="py-4 pr-6 text-gray-300 align-top">Real-time immutable ledger + automated reconciliation</td></tr><tr class="border-b border-white/10"><th scope="row" class="text-left py-4 pr-4 pl-6 text-white font-semibold align-top">Best for</th><td class="py-4 pr-4 text-gray-300 align-top">Early validation where speed beats margin</td><td class="py-4 pr-6 text-gray-300 align-top">Scaling fintechs, marketplaces, and payment platforms</td></tr>
+                        </tbody>
+                    </table>
+                </div>
+                <p class="text-xs text-gray-500 mt-4">Ranges are directional. Exact scope, price, and dates are fixed in a written proposal after a short discovery call.</p>
+            </div>
+        </section>
+
+        <section class="py-16 bg-gradient-to-b from-primary to-secondary/20">
+            <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-2xl md:text-4xl font-bold text-white mb-8 animated-gradient-text">Which should you choose?</h2>
+                <div class="grid md:grid-cols-2 gap-6">
+                    <div class="p-6 md:p-8 rounded-2xl bg-secondary/40 border border-white/10">
+                        <h3 class="text-xl font-bold text-white mb-4">Choose BaaS-First Stack if…</h3>
+                        <ul class="space-y-3 text-sm text-gray-300 list-disc list-inside leading-relaxed"><li>You need card issuing or FDIC-insured accounts live in under 8 weeks.</li><li>You are validating product-market fit with a small pilot cohort.</li><li>You have a lean team and want one vendor handling bank partnerships.</li></ul>
+                    </div>
+                    <div class="p-6 md:p-8 rounded-2xl bg-secondary/40 border border-accent/30">
+                        <h3 class="text-xl font-bold text-white mb-4">Choose Custom Ledger + Multi-Rail if…</h3>
+                        <ul class="space-y-3 text-sm text-gray-300 list-disc list-inside leading-relaxed"><li>You are building a marketplace, treasury tool, or high-volume payment flow.</li><li>You need multi-PSP routing (Stripe, Adyen, Razorpay) or immutable audit logs.</li><li>Sponsor-bank dependency is a board-level or regulatory risk.</li></ul>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 bg-primary">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-2xl md:text-4xl font-bold text-white mb-6 animated-gradient-text">How Artum8 Labs approaches it</h2>
+                <div class="space-y-4 text-gray-300 leading-relaxed">
+                    <p>We design fintech systems around a strict separation of concerns: your own PostgreSQL double-entry ledger as the source of truth, wrapped with idempotent payment orchestration and pluggable KYC/AML providers.</p><p>That gives you the speed of modern APIs without trapping your balances, reconciliation history, or customer workflows inside a single vendor.</p>
+                </div>
+                <div class="mt-8 p-6 rounded-2xl bg-secondary/40 border border-white/10">
+                    <p class="text-sm text-gray-300"><span class="text-white font-semibold">Published anchors:</span> marketing sites from <span class="text-accent font-semibold">$3,000</span>, SaaS &amp; web apps from <span class="text-accent font-semibold">$8,000</span>, AI automations <span class="text-accent font-semibold">$500–$5,000</span>. See <a href="/pricing.md" class="text-accent hover:underline">full pricing anchors</a>.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="py-16 bg-gradient-to-b from-primary to-secondary/20">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+                <h2 class="text-2xl md:text-4xl font-bold text-white mb-8 animated-gradient-text">Frequently asked questions</h2>
+                <div class="space-y-4"><div class="p-6 rounded-2xl bg-secondary/40 border border-white/10"><h3 class="text-lg font-semibold text-white mb-2">Do we need a custom ledger if we use Stripe or a BaaS?</h3><p class="text-gray-300 text-sm leading-relaxed">Yes, for any platform holding user balances, escrow, or multi-party splits. An internal double-entry ledger prevents reconciliation drift and makes bank migrations possible.</p></div><div class="p-6 rounded-2xl bg-secondary/40 border border-white/10"><h3 class="text-lg font-semibold text-white mb-2">How do you handle PCI-DSS and security?</h3><p class="text-gray-300 text-sm leading-relaxed">We tokenize card data at the PSP edge, enforce strict RBAC, encrypt PII at rest and in transit, and log every financial state transition immutably.</p></div><div class="p-6 rounded-2xl bg-secondary/40 border border-white/10"><h3 class="text-lg font-semibold text-white mb-2">What does a fintech MVP build cost?</h3><p class="text-gray-300 text-sm leading-relaxed">Custom fintech platforms typically start from $12,000 depending on payment rails, KYC integrations, and reporting scope.</p></div><div class="p-6 rounded-2xl bg-secondary/40 border border-white/10"><h3 class="text-lg font-semibold text-white mb-2">Can you integrate with existing sponsor banks or PSPs?</h3><p class="text-gray-300 text-sm leading-relaxed">Yes—we integrate Stripe, Adyen, Razorpay, Plaid, Wise, and custom bank APIs.</p></div></div>
+            </div>
+        </section>
+
+        <section class="py-16 bg-primary border-t border-secondary/20">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-2xl md:text-4xl font-bold text-white mb-4">Need a straight answer for your project?</h2>
+                <p class="text-gray-300 mb-8 max-w-2xl mx-auto">Tell us the constraint you are solving for. We will recommend the simpler option first, even when it means a smaller engagement.</p>
+                <div class="flex flex-col sm:flex-row gap-4 justify-center">
+                    <a href="/contact" class="btn-primary px-8 py-3">Get a fixed proposal</a>
+                    <a href="/how-we-work" class="btn-secondary px-8 py-3">See how we work</a>
+                </div>
+                <div class="mt-10">
+                    <p class="text-xs uppercase tracking-widest text-gray-500 mb-4">Related</p>
+                    <div class="flex flex-wrap gap-3 justify-center"><a href="/services/fintech-solutions-payment-infrastructure" class="px-4 py-2 rounded-full bg-secondary/60 border border-white/10 text-sm text-gray-300 hover:text-accent hover:border-accent transition-colors">Fintech Solutions</a><a href="/services/web-applications-cloud-architecture" class="px-4 py-2 rounded-full bg-secondary/60 border border-white/10 text-sm text-gray-300 hover:text-accent hover:border-accent transition-colors">Web Applications</a><a href="/services/ai-automation" class="px-4 py-2 rounded-full bg-secondary/60 border border-white/10 text-sm text-gray-300 hover:text-accent hover:border-accent transition-colors">AI Automation</a></div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-primary/95 border-t border-secondary/30 text-gray-400 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8 mb-8">
+                <div>
+                    <img src="/images/logo.png" alt="Artum8 Labs Logo" class="h-10 w-auto mb-4" width="160" height="40" />
+                    <p class="text-sm text-gray-400">Engineering high-performance web systems, WebGL experiences, and enterprise digital solutions.</p>
+                    <p class="text-xs text-gray-500 mt-2"><a href="mailto:hello@artum8labs.com" class="hover:text-accent">hello@artum8labs.com</a></p>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Services</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="/services/web-applications-cloud-architecture" class="hover:text-accent">Web Applications</a></li>
+                        <li><a href="/services/3d-websites-webgl-experiences" class="hover:text-accent">3D & WebGL</a></li>
+                        <li><a href="/services/fintech-solutions-payment-infrastructure" class="hover:text-accent">Fintech Solutions</a></li>
+                        <li><a href="/services/healthtech-platforms-clinical-portals" class="hover:text-accent">Healthtech Platforms</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Company</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="/about" class="hover:text-accent">About Us</a></li>
+                        <li><a href="/how-we-work" class="hover:text-accent">How We Work</a></li>
+                        <li><a href="/portfolio" class="hover:text-accent">Portfolio</a></li>
+                        <li><a href="/team" class="hover:text-accent">Team</a></li>
+                        <li><a href="/success-stories" class="hover:text-accent">Proof</a></li>
+                        <li><a href="/automations" class="hover:text-accent">A8 Automations</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-white font-semibold mb-4 text-sm uppercase tracking-wider">Legal &amp; Profiles</h3>
+                    <ul class="space-y-2 text-sm">
+                        <li><a href="/privacy" class="hover:text-accent">Privacy Policy</a></li>
+                        <li><a href="/terms" class="hover:text-accent">Terms of Service</a></li>
+                        <li><a href="/contact" class="hover:text-accent">Contact</a></li>
+                        <li><a href="https://www.goodfirms.co/company/artum-8-labs" target="_blank" rel="noopener noreferrer" class="hover:text-accent">GoodFirms Profile</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-secondary/20 pt-8 text-center text-xs text-gray-500">
+                <p>&copy; 2026 Artum8 Labs. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const mobileMenuButton = document.getElementById('mobile-menu-button');
+        const mobileMenu = document.getElementById('mobile-menu');
+        if (mobileMenuButton && mobileMenu) {
+            mobileMenuButton.addEventListener('click', () => {
+                const expanded = mobileMenuButton.getAttribute('aria-expanded') === 'true' || false;
+                mobileMenuButton.setAttribute('aria-expanded', !expanded);
+                mobileMenu.classList.toggle('hidden');
+            });
+        }
+    </script>
+</body>
+</html>

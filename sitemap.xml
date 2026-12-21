@@ -220,4 +220,28 @@
     <priority>0.8</priority>
     <changefreq>monthly</changefreq>
   </url>
+  <url>
+    <loc>https://www.artum8labs.com/shopify-plus-vs-custom-ecommerce</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.artum8labs.com/custom-fintech-platform-vs-baas</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.artum8labs.com/threejs-vs-spline-for-3d-websites</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
+  <url>
+    <loc>https://www.artum8labs.com/nextjs-vs-react-for-saas</loc>
+    <lastmod>2026-12-21</lastmod>
+    <priority>0.8</priority>
+    <changefreq>monthly</changefreq>
+  </url>
 </urlset>
