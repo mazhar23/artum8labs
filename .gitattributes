@@ -1,0 +1,18 @@
+# Normalize line endings to LF on checkout/commit (stops CRLF churn on Windows/WSL)
+* text=auto eol=lf
+
+# Binary files — never touch line endings
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.webp binary
+*.ico binary
+*.mp4 binary
+*.webm binary
+*.zip binary
+*.gz binary
+*.ttf binary
+*.woff binary
+*.woff2 binary
+*.pdf binary

@@ -108,7 +108,7 @@ goodfirms.co/company/artum-8-labs
   **"No reviews submitted yet"**, lists 3 clients (onservetech, intulist.co,
   fastpayoutloan.com)
 - Founder LinkedIn (`linkedin.com/in/impressivefollow`, Mazhar Khan) surfaces
-  well; company page `linkedin.com/company/artum8labs` did not surface
+  well; company page `linkedin.com/company/artum-8-labs` did not surface
   (verify it resolves publicly)
 - Clutch profile is linked in footer/schema but did **not** surface for
   `site:clutch.co "Artum8 Labs"` — review count unverified
@@ -189,7 +189,11 @@ from deployment; see Phase 0.
       Clutch reviews**; complete + index the Clutch profile (service lines,
       portfolio, US location if legitimate).
       *(Owner handling review requests — due 2026-12-23 per user.)*
-- [ ] Verify LinkedIn company page resolves publicly; mirror founder activity.
+- [x] Verify LinkedIn company page resolves publicly; mirror founder activity.
+      *(Found 2026-12-22: real slug is `artum-8-labs` — website linked to the 404
+      slug `artum8labs`, fixed locally in 8 files (commit/deploy pending).
+      Optimization pack: `guides/linkedin-company-page-optimization-2026-12-22.md`;
+      user to apply copy in Page admin.)*
 - [ ] Google Search Console + Bing Webmaster: submit sitemap, verify, baseline.
 - [ ] Add author/date bylines to blog posts.
 - [x] Exclude `/previews/` from deployment (`.vercelignore` or move out of root).
