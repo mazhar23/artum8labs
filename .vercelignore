@@ -1,5 +1,6 @@
 .git
 node_modules
+previews/
 *.zip
 *.tar.gz
 .kilo
